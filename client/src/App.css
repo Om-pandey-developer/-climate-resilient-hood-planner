@@ -1,0 +1,58 @@
+/* client/src/App.css */
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: row;
+  height: calc(100vh - 150px); /* Adjust height based on header size */
+}
+
+.map-container {
+  flex: 3; /* Map takes up 3/4 of the space */
+  height: 100%;
+}
+
+.info-panel {
+  flex: 1; /* Info panel takes up 1/4 of the space */
+  padding: 20px;
+  background-color: #f0f0f0;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.leaflet-container {
+    height: 100%;
+    width: 100%;
+}/* client/src/App.css */
+/* (You can add this at the end of the existing file) */
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.App-header h1 {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
